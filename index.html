@@ -2,21 +2,25 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
   <title>Tour de Kelok</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Tour de Kelok</h1>
-  <main>
-    <figure><img src="assets/cover.png" alt="Cover"><figcaption>Cover</figcaption></figure>
-    <figure><img src="assets/screenshot-1.png" alt="Garis start"><figcaption>Garis start</figcaption></figure>
-    <figure><img src="assets/screenshot-2.png" alt="Balapan di kelok"><figcaption>Balapan di kelok</figcaption></figure>
-    <figure><img src="assets/screenshot-3.png" alt="Tanjakan jembatan"><figcaption>Tanjakan jembatan</figcaption></figure>
-    <figure><img src="assets/screenshot-4.png" alt="Turunan senja"><figcaption>Turunan senja</figcaption></figure>
-    <figure><img src="assets/screenshot-5.png" alt="Layar finis"><figcaption>Layar finis</figcaption></figure>
-  </main>
-  <dialog id="zoom"><img alt=""></dialog>
+  <div id="hud"><span id="pos"></span><span id="bar"><i id="prog"></i></span><span id="spd"></span></div>
+  <div id="stam"><i id="st"></i></div>
+  <div id="ctl">
+    <button data-k="left" aria-label="Belok kiri">◀</button>
+    <button data-k="right" aria-label="Belok kanan">▶</button>
+    <button data-k="brake">REM</button>
+    <button data-k="up">KAYUH</button>
+  </div>
+  <div id="menu">
+    <img src="assets/cover.png" alt="Tour de Kelok">
+    <p id="msg">Panah atau WASD: ↑ kayuh, ↓ rem, ← → belok</p>
+    <button id="go">MULAI</button>
+  </div>
+  <script src="js/three.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>

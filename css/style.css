@@ -1,8 +1,14 @@
-body{margin:0;padding:24px;background:#1d1b2e;color:#fff;font-family:Arial,sans-serif}
-h1{text-align:center;color:#ffd23f}
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:1200px;margin:auto}
-figure{margin:0;cursor:pointer}
-figure:first-child{grid-column:1/-1}
-img{width:100%;border-radius:10px;display:block}
-figcaption{padding:8px 0}
-dialog{width:min(95vw,1280px);padding:0;border:0;background:none}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+body{margin:0;overflow:hidden;font-family:Arial,sans-serif;color:#fff;touch-action:none}
+canvas{display:block}
+#hud{position:fixed;top:12px;left:12px;right:12px;display:flex;gap:12px;align-items:center;justify-content:space-between;font-weight:800;text-shadow:0 2px 4px #000}
+#bar,#stam{flex:1;max-width:420px;height:12px;background:#0007;border-radius:6px;overflow:hidden}
+#stam{position:fixed;top:44px;left:12px;width:180px}
+i{display:block;height:100%;width:0;background:#ffd23f}
+#st{background:#4ade80;width:100%}
+#ctl{position:fixed;bottom:16px;left:12px;right:12px;display:flex;gap:10px}
+button{border:0;border-radius:40px;padding:20px 22px;font-weight:800;font-size:18px;background:#171923cc;color:#fff}
+#ctl button:nth-child(3){margin-left:auto}
+#ctl button:nth-child(4),#go{background:#ff7a3d}
+#menu{position:fixed;inset:0;background:#171923e6;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;text-align:center;padding:16px}
+#menu img{max-width:min(90vw,640px);max-height:55vh;border-radius:14px}
