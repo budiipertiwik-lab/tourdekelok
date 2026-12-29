@@ -1,0 +1,8 @@
+body{margin:0;padding:24px;background:#1d1b2e;color:#fff;font-family:Arial,sans-serif}
+h1{text-align:center;color:#ffd23f}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:1200px;margin:auto}
+figure{margin:0;cursor:pointer}
+figure:first-child{grid-column:1/-1}
+img{width:100%;border-radius:10px;display:block}
+figcaption{padding:8px 0}
+dialog{width:min(95vw,1280px);padding:0;border:0;background:none}
